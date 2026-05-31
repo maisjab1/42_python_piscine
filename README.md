@@ -4,9 +4,9 @@ This repository collects all 42 school python piscine projects:
 
 ## Repositories
 
-- [Growing Code]([https://github.com/user/repo1](https://github.com/maisjab1/Growing-Code)
-- [Code cultivation]([https://github.com/user/repo2](https://github.com/maisjab1/CodeCaltivatuion)
-- [Garden Garduian]([https://github.com/user/repo3](https://github.com/maisjab1/Garden-Guardian)
+- [Growing Code](https://github.com/maisjab1/Growing-Code)
+- [Code cultivation](https://github.com/maisjab1/CodeCaltivatuion)
+- [Garden Garduian](https://github.com/maisjab1/Garden-Guardian)
 - [Data Quest](https://github.com/maisjab1/DataQuest)
 - [Data Archavest](https://github.com/maisjab1/DataArchavest)
 - [Code Nexus](https://github.com/maisjab1/CodeNexus)
